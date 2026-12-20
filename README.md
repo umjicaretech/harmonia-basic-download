@@ -1,6 +1,6 @@
 # 하모니아랜드 클래식 Basic
 
-**[안드로이드 앱 다운로드 · 약 411MB](https://github.com/umjicaretech/harmonia-basic-download/releases/latest/download/HarmoniaLand-Caregiver-Basic.apk)**
+**[안드로이드 앱 1.2 다운로드 · 약 411MB](https://github.com/umjicaretech/harmonia-basic-download/releases/latest/download/HarmoniaLand-Caregiver-Basic.apk)**
 
 갤럭시탭이나 안드로이드 스마트폰에서 사용할 수 있습니다. Android 8.0 이상과 최신 Android 시스템 WebView를 권장합니다. 아이폰과 아이패드에는 설치할 수 없습니다.
 
